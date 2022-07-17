@@ -33,7 +33,7 @@ Your code (.pde files, specifically) is copied into your current version folder 
 This image is what will display as a thumbnail for each version. If you'd like to display something else, just put anything called "render.png" in your folder! 
 * * /_1 
 * * ...
-These folders contain the code for the corresponding node. When you make a new version (by forking the current one), your current code is copied into the corresponding directory here (only .pde files right now). Whenever you make changes to your .pde files in the project folder, they'll be automatically copied to the right folder here. You shouldn't need to look through these folders to use Quickpose, but you can if you want. (If you end up having to go through them, please let me know! It probably means I've forgotten to add a feature 😄) 
+Whenever you make changes to your .pde files in the project folder, they'll be automatically copied to the right folder here. You shouldn't need to look through these folders to use Quickpose, but you can if you want. (If you end up having to go through them, please let me know! It probably means I've forgotten to add a feature 😄) 
 
 * * quickpose.tldr : This contains all the information required to draw the canvas. It a JSON file that looks like this:
 > ``` {
