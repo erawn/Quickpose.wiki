@@ -1,10 +1,13 @@
 Quickpose only modifies files within Processing Project folders which you run it within, so this article will explain the file structure of a single Quickpose Project:
 
 Project_Folder/
-* Sketch_name.pde : Your main Processing sketch
-* render.png : the image that is saved from your processing sketch that will become the newest thumbnail
+* Sketch_name.pde 
+> Your main Processing sketch
+* render.png 
+> the image that is saved from your processing sketch that will become the newest thumbnail
 * Quickpose/
-* * tree.json : This file contains your version history, it looks something like this:
+* * tree.json 
+> This file contains your version history, it looks something like this:
 > ``` 
 > "ProjectName":"sketch_220715a",
 > "CurrentNode":6,
@@ -24,18 +27,19 @@ Jul 15, 2022 1:21:03 PM template.tool.Quickpose lambda$networkSetup$5
 INFO: Select0
 ```
 
-This log won't contain any information besides whats shown above, with different action names (e.g. fork 5, select 4, add cat.png)
+> This log won't contain any information besides whats shown above, with different action names (e.g. fork 5, select 4, add cat.png)
 
 * * /_0 
 * * * Sketch_name.pde 
-Your code (.pde files, specifically) is copied into your current version folder automatically
+> Your code (.pde files, specifically) is copied into your current version folder automatically
 * * * render.png 
-This image is what will display as a thumbnail for each version. If you'd like to display something else, just put anything called "render.png" in your folder! 
+> This image is what will display as a thumbnail for each version. If you'd like to display something else, just put anything called "render.png" in your folder! 
 * * /_1 
 * * ...
-Whenever you make changes to your .pde files in the project folder, they'll be automatically copied to the right folder here. You shouldn't need to look through these folders to use Quickpose, but you can if you want. (If you end up having to go through them, please let me know! It probably means I've forgotten to add a feature 😄) 
+> Whenever you make changes to your .pde files in the project folder, they'll be automatically copied to the right folder here. You shouldn't need to look through these folders to use Quickpose, but you can if you want. (If you end up having to go through them, please let me know! It probably means I've forgotten to add a feature 😄) 
 
-* * quickpose.tldr : This contains all the information required to draw the canvas. It a JSON file that looks like this:
+* * quickpose.tldr 
+> This contains all the information required to draw the canvas. It a JSON file that looks like this:
 > ``` {
 >   "name": "quickpose.tldr",
 >   "fileHandle": null,
