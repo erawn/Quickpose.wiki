@@ -29,11 +29,16 @@ INFO: Select0
 
 > This log won't contain any information besides whats shown above, with different action names (e.g. fork 5, select 4, add cat.png)
 
+* * * quickpose{TIMESTAMP}.tldr 
+> this is a periodic backup of your canvas file. If it goes beyond 100, they'll be put into a zip archive to save space. You can always just unzip the archive if you want to look at what's in there. 
+
 * * /_0 
 * * * Sketch_name.pde 
 > Your code (.pde files, specifically) is copied into your current version folder automatically
 * * * render.png 
 > This image is what will display as a thumbnail for each version. If you'd like to display something else, just put anything called "render.png" in your folder! 
+* * * /checkpoint0...n
+> These are your checkpoint folders, saved everytime you press CTRL+S or navigate between versions with changes to a version. 
 * * /_1 
 * * ...
 > Whenever you make changes to your .pde files in the project folder, they'll be automatically copied to the right folder here. You shouldn't need to look through these folders to use Quickpose, but you can if you want. (If you end up having to go through them, please let me know! It probably means I've forgotten to add a feature 😄) 
